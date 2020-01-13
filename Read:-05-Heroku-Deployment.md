@@ -11,4 +11,6 @@ http.createServer(function(request, response) {
   response.end();
 }).listen(3000);`
 
+(There are other steps you need to do in the terminal and it will be shown to you in class)
+
 * In-depth site on how to deploy your blog to Heroku using Node.js: https://howtonode.org/deploy-blog-to-heroku
