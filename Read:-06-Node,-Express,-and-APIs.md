@@ -6,3 +6,5 @@
 * You can check the version of node installed on your machine, if it's there, using node -v in your terminal.
 * To check which version of npm you have installed, use npm -v in your terminal. 
 * Good resource to learn more: https://www.sitepoint.com/an-introduction-to-node-js/
+
+* working with node means you're in terminal
